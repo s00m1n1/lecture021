@@ -29,6 +29,7 @@ public class OrderController {
 	// 사용자의 모든 주문 목록
 	@GetMapping("/orders/user-orders/{userId}")
 	public ResponseEntity<List<OrderDto>> getUserOrders(@PathVariable("userId") String userId) {
+		String hi = "테스트용";
 		return ResponseEntity.ok(orderService.getUserOrders(userId));
 	}	
 	
